@@ -1,5 +1,6 @@
 Welcome to the Stitchia-DAO wiki!
 
+
 We have been trying to span out a working first beta of Stitchia since the end of 2021. Back then we were fascinated by the idea of creating a private network (like the angel clubs), or a cooperative of some future sort, where members would contribute in different ways to help good ideas get initial funding.
 
 After some classic technical turmoils and pitfalls, we have parked the idea until we manage to crystallise at least the basic concept. 
@@ -10,6 +11,8 @@ If you'd like to get involved in any ways, please reach us out. Same applies for
 
 "To create a new age community driven crowdfunding protocol."
 
+
 BTC address for donations: bc1qam4qsju8ugedt7zjlf6s6e53gltshvrgpwjpvh
+
 ETH address for donations: 0x15172aE1a0456ebE6299527A4FDc9e590818Faa1
 
